@@ -125,6 +125,45 @@ button:last-child {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+/* --- Responsive Design --- */
+@media (max-width: 600px) {
+    .contenido,
+    .texto1,
+    .texto2,
+    .texto3 {
+        margin: 8px;
+        padding: 8px;
+        min-width: 0;
+        max-width: 100%;
+        font-size: 1em;
+    }
+    .formulario-contacto {
+        margin: 10px;
+        padding: 5px;
+    }
+    .formulario-contacto form {
+        margin: 10px;
+        padding: 10px;
+        width: 100%;
+    }
+    .formulario-contacto input[type="text"],
+    .formulario-contacto input[type="email"],
+    .formulario-contacto textarea {
+        width: 100%;
+        font-size: 1em;
+    }
+    .formulario-contacto h2 {
+        font-size: 1.1em;
+    }
+    .formulario-contacto h5 {
+        font-size: 1em;
+    }
+    button {
+        width: 100%;
+        font-size: 1em;
+    }
+}
+
 
 
 
